@@ -1,0 +1,141 @@
+import Countries
+class Card(object):
+    def __init__(self,cardID,name,faction,op,remove):
+        self.cardID=cardID
+        self.name=name
+        self.op=op
+        self.faction=faction#"A"or"L"
+        self.remove=remove
+        self.can_event=1#1 normal 0 cannot
+    def event(self,game):
+        event_dict[self.cardID](game)
+C1=Card(1,"北非诸王国独立*","A",3,True)
+C2=Card(2,"种族隔离制度*","A",2,True)
+C3=Card(3,"茅茅起义*","L",2,True)
+C4=Card(4,"阿尔及利亚战争*","L",3,True)
+C5=Card(5,"全非人民大会*","L",4,True)
+C6=Card(6,"泛非主义","A",2,False)
+C7=Card(7,"“非洲必须统一”*","A",3,True)
+C8=Card(8,"加纳独立*","A",2,True)
+C9=Card(9,"变革之风*","L",3,True)
+C10=Card(10,"几内亚的选择*","L",3,True)
+C11=Card(11,"刚果危机*","A",3,True)
+C12=Card(12,"联合国大会第1514号决议*","L",2,True)
+C13=Card(13,"联合国DC-6号班机空难*","A",2,True)
+C14=Card(14,"自由军官运动*","L",2,True)
+C15=Card(15,"非洲统一组织成立*","A",1,True)
+C16=Card(16,"卢蒙巴之死","L",2,False)
+C17=Card(17,"非洲年*","L",1,True)
+C18=Card(18,"不结盟运动*","L",2,True)
+C19=Card(19,"苏伊士危机*","L",2,True)
+C20=Card(20,"史密斯的罗德西亚*","A",2,True)
+C21=Card(21,"大人物综合征","A",2,False)
+C22=Card(22,"冷战","A",4,False)
+C23=Card(23,"沙佩维尔屠杀*","L",2,True)
+C24=Card(24,"拉斯塔法里运动*","A",2,True)
+C25=Card(25,"葡萄牙殖民地战争*","L",2,True)
+C26=Card(26,"康乃馨革命*","A",2,True)
+C27=Card(27,"比亚法拉战争*","L",2,True)
+C28=Card(28,"非洲的人民共和国*","A",2,True)
+C29=Card(29,"乌贾马*","L",2,True)
+C30=Card(30,"赞比亚人道主义*","L",2,True)
+C31=Card(31,"坦赞铁路","L",2,False)
+C32=Card(32,"绿色革命*","A",3,True)
+C33=Card(33,"南非边境战争*","A",2,True)
+C34=Card(34,"非洲社会主义","L",3,False)
+C35=Card(35,"变色龙克雷库*","A",2,True)
+C36=Card(36,"诗人桑戈尔*","A",2,True)
+C37=Card(37,"中非帝国*","A",2,True)
+C38=Card(38,"最后的苏格兰王*","A",2,True)
+C39=Card(39,"德尔格*","A",3,True)
+C40=Card(40,"老人博瓦尼*","A",2,True)
+C41=Card(41,"疯子恩圭马*","A",2,True)
+C42=Card(42,"军政府*","A",3,True)
+C43=Card(43,"领袖至上*","A",3,True)
+C44=Card(44,"大国援助*","A",3,True)
+C45=Card(45,"万王之王*","A",2,True)
+C46=Card(46,"新殖民主义*","A",4,True)
+C47=Card(47,"地区主义*","L",3,True)
+C48=Card(48,"安哥拉内战*","L",2,True)
+C49=Card(49,"游击战争","L",2,False)
+C50=Card(50,"东欧剧变*","L",2,True)
+C51=Card(51,"苏联解体*","L",4,True)
+C52=Card(52,"卡盖拉战争*","L",2,True)
+C53=Card(53,"人民救赎委员会*","A",2,True)
+C54=Card(54,"独裁者末日*","L",3,True)
+C55=Card(55,"政治刺杀","L",2,False)
+C56=Card(56,"所有人类的结局","A",1,False)
+C57=Card(57,"科菲·安南*","L",2,True)
+C58=Card(58,"血钻*","A",2,True)
+C59=Card(59,"内战","A",2,False)
+C60=Card(60,"阿尔及利亚内战*","L",2,True)
+C61=Card(61,"恐怖主义*","A",4,True)
+C62=Card(62,"自由日*","L",2,True)
+C63=Card(63,"真相与和解委员会*","L",3,True)
+C64=Card(64,"《坚定不移》*","L",2,True)
+C65=Card(65,"天下一家*","L",2,True)
+C66=Card(66,"桑戈尔的遗产*","L",3,True)
+C67=Card(67,"第三波民主化*","L",4,True)
+C68=Card(68,"加纳第四共和国*","L",3,True)
+C69=Card(69,"贝宁的新生*","L",2,True)
+C70=Card(70,"科特迪瓦奇迹*","A",2,True)
+C71=Card(71,"津巴布韦的胜利*","L",2,True)
+C72=Card(72,"卢旺达种族大屠杀*","A",2,True)
+C73=Card(73,"非洲的世界大战*","A",4,True)
+C74=Card(74,"正直的人*","L",2,True)
+C75=Card(75,"黑鹰坠落*","A",3,True)
+C76=Card(76,"美利坚合众国*","L",4,True)
+C77=Card(77,"尼日利亚恢复选举*","L",2,True)
+C78=Card(78,"非洲的民主典范*","L",3,True)
+C79=Card(79,"摩洛哥的铅年*","A",2,True)
+C80=Card(80,"部族主义","A",3,False)
+C81=Card(81,"欧加登战争*","L",2,True)
+C82=Card(82,"锡德拉湾事件*","A",2,True)
+C83=Card(83,"雇佣军*","A",2,True)
+C84=Card(84,"丰田战争*","L",2,True)
+C85=Card(85,"南非民主大会*","L",1,True)
+C86=Card(86,"阿拉伯之春*","L",4,True)
+C87=Card(87,"混合政体*","A",3,True)
+C88=Card(88,"安巴佐尼亚战争*","A",3,True)
+C89=Card(89,"选举舞弊*","A",3,True)
+C90=Card(90,"家族政治*","A",3,True)
+C91=Card(91,"重返政坛*","A",2,True)
+C92=Card(92,"非洲联盟*","L",4,True)
+C93=Card(93,"女总统瑟利夫*","L",3,True)
+C94=Card(94,"南非世界杯*","L",3,True)
+C95=Card(95,"政变带*","A",2,True)
+C96=Card(96,"萨赫勒国家联盟*","A",3,True)
+C97=Card(97,"中国与非洲特殊关系*","L",3,True)
+C98=Card(98,"腐化*","A",2,True)
+C99=Card(99,"曼德拉效应*","A",3,True)
+C100=Card(100,"巴拉克·奥巴马*","L",3,True)
+C101=Card(101,"非洲大陆自由贸易区*","L",3,True)
+C102=Card(102,"反恐战争*","L",2,True)
+C103=Card(103,"姆巴索戈现象*","A",3,True)
+C104=Card(104,"苏丹内战*","A",2,True)
+C105=Card(105,"全球化浪潮*","L",3,True)
+C106=Card(106,"非洲债务危机*","L",3,True)
+C107=Card(107,"法军撤离非洲*","A",3,True)
+C108=Card(108,"阿拉伯之冬*","A",4,True)
+C109=Card(109,"非洲崛起*","L",2,True)
+C110=Card(110,"终身掌权者*","A",3,True)
+card_list=[C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,
+           C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,
+           C21,C22,C23,C24,C25,C26,C27,C28,C29,C30,
+           C31,C32,C33,C34,C35,C36,C37,C38,C39,C40,
+           C41,C42,C43,C44,C45,C46,C47,C48,C49,C50,
+           C51,C52,C53,C54,C55,C56,C57,C58,C59,C60,
+           C61,C62,C63,C64,C65,C66,C67,C68,C69,C70,
+           C71,C72,C73,C74,C75,C76,C77,C78,C79,C80,
+           C81,C82,C83,C84,C85,C86,C87,C88,C89,C90,
+           C91,C92,C93,C94,C95,C96,C97,C98,C99,C100,
+           C101,C102,C103,C104,C105,C106,C107,C108,C109,C110]
+card_dict={}
+for card in card_list:
+    card_dict[card.cardID]=card
+def eventA1(game):
+    pass
+event_dict={}
+
+    
+    

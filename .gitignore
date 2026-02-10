@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.rar
+*.vmod
+test_results_*.txt
